@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:w3c.github.io)",
+      "Bash(curl -sL \"https://api.github.com/repos/steinbergmedia/bravura/contents/redist/otf\")",
+      "Bash(python3 -c \"import sys,json; [print\\(f[''''name''''], f.get\\(''''download_url'''',''''''''\\)\\) for f in json.load\\(sys.stdin\\)]\")",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/steinbergmedia/bravura/master/redist/otf/Bravura.otf\" -o \"/Users/scott/Claude Projects/Notation App/src/main/resources/fonts/Bravura.otf\")",
+      "Bash(java -version)",
+      "Bash(/usr/libexec/java_home -V)",
+      "Read(//Library/Java/JavaVirtualMachines/**)",
+      "Bash(brew list:*)",
+      "Bash(chmod +x \"/Users/scott/Claude Projects/Notation App/gradlew\")"
+    ]
+  }
+}
